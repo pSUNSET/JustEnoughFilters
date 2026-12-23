@@ -40,7 +40,7 @@ public abstract class JeiIngredientFilterMixin implements IFilterProxy {
     }
 
     @Inject(method = "getIngredientListUncached", at = @At("RETURN"), cancellable = true)
-    private void jef$applyFilters(String filterText, CallbackInfoReturnable<Stream<ITypedIngredient<?>>> cir) {
+    private void jef$applyFilters(CallbackInfoReturnable<Stream<ITypedIngredient<?>>> cir) {
         Stream<ITypedIngredient<?>> originalStream = cir.getReturnValue();
 
         Stream<ITypedIngredient<?>> filteredStream = originalStream.filter(ingredient -> {

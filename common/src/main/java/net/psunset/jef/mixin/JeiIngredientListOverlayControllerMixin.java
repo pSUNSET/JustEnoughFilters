@@ -22,7 +22,7 @@ public class JeiIngredientListOverlayControllerMixin {
     private IIngredientGridView contentsView;
 
     @Inject(method = "updateBounds", at = @At("TAIL"))
-    private void jef$updateJefBounds(IGuiProperties guiProperties, Set<ImmutableRect2i> guiExclusionAreas, CallbackInfo ci) {
+    private void jef$updateJefBounds(CallbackInfo ci) {
         InventoryOverlayManager.INSTANCE.updateBounds(JeiJefAreaReserver.INSTANCE.getSpace().matchWidthAndX(this.contentsView.getBackgroundArea()).toMutable());
     }
 }
