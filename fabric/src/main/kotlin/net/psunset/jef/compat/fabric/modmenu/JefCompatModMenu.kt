@@ -6,13 +6,10 @@ import net.psunset.jef.JustEnoughFilters
 import net.psunset.jef.gui.config.JefMainConfigScreen
 
 class JefCompatModMenu : ModMenuApi {
-    override fun getModConfigScreenFactory(): ConfigScreenFactory<JefMainConfigScreen?> {
+    override fun getModConfigScreenFactory(): ConfigScreenFactory<JefMainConfigScreen> {
         return ConfigScreenFactory {
-            if (JustEnoughFilters.isActive == true) {
-                JefMainConfigScreen(it)
-            } else {
-                null
-            }
+            if (JustEnoughFilters.isActive == true) JefMainConfigScreen(it)
+            else null
         }
     }
 }
