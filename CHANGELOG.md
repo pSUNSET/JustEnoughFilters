@@ -1,2 +1,2 @@
 - Fixes
-    - JEI panel not shown. (#11, by [@awkwardusername](https://github.com/awkwardusername))
+    - Crashes when item list panel too small.
