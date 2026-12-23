@@ -69,7 +69,7 @@ fun GuiGraphicsExtractor.scaledItem(
     scale: Float = 16.0f,
     seed: Int = 0,
 ) {
-    if (!stack.isEmpty) {
+    if (!stack.isEmpty && scale >= 1.0f) {
         val itemStackRenderState = TrackingItemStackRenderState()
         this.minecraft.itemModelResolver.updateForTopItem(
             itemStackRenderState,
