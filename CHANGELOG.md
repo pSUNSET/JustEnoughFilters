@@ -1,2 +1,2 @@
 - Fixes
-  - Incompatibility with JEI (#9)
+  - Crashes when item list panel too small.
