@@ -31,8 +31,10 @@ dependencies {
     modImplementation "net.fabricmc.fabric-api:fabric-api:$fabric_api_version+$minecraft_version"
     modImplementation "net.fabricmc:fabric-language-kotlin:$fabric_kotlin_version"
 
-    modCompileOnly "mezz.jei:jei-$minecraft_version-fabric:$jei_version"
-//    modLocalRuntime "net.mezzdev.config:mezz_config-1.21.1-fabric:$mezz_config_version"
+    modCompileOnly "mezz.jei:jei-$minecraft_version-fabric:19.56.0.441" // latest version with loom 1.13
+//    modRuntimeOnly "mezz.jei:jei-$minecraft_version-fabric:$jei_version"
+//    modLocalRuntime "net.mezzdev.config:mezz_config-$minecraft_version-fabric:$mezz_config_version"
+//    modLocalRuntime "net.mezzdev.config:mezz_config_gui-$minecraft_version-fabric:$mezz_config_gui_version"
 
     modImplementation "me.shedaniel:RoughlyEnoughItems-fabric:$rei_version"
 
